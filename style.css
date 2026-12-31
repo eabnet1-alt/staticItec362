@@ -4,7 +4,7 @@
   --lavender: #a777e1;
   --deep-purple: #8062cc;
   --ink-purple: #292068;
-  --white: #fff;
+  --white: #000;
 }
 
 * {
@@ -157,7 +157,7 @@ a {
 
 .clippy-image {
   width: min(190px, 68%);
-  max-height: 148px;
+  max-height: 140px;
   object-fit: contain;
 }
 
