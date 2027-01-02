@@ -102,8 +102,8 @@ a {
 }
 
 .feature-row {
-  flex: 1 0 auto;
-  min-height: clamp(135px, 20.8vh, 166px);
+  flex: 0 0 auto;
+  min-height: clamp(8.5rem, 20.8vh, 10.375rem);
   display: grid;
   grid-template-columns: 1fr 1fr;
   align-items: center;
