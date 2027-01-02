@@ -17,6 +17,7 @@ img {
 
 html {
   scroll-behavior: smooth;
+  overflow-y: auto;
 }
 
 body {
