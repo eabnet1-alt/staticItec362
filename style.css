@@ -4,11 +4,15 @@
   --lavender: #a777e1;
   --deep-purple: #8062cc;
   --ink-purple: #292068;
-  --white: #000;
+  --white: #fff;
 }
 
 * {
   box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
 }
 
 html {
@@ -80,6 +84,10 @@ a {
 }
 
 .main-nav a {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  padding: 8px;
   font-size: clamp(1.1rem, 2.4vw, 1.8rem);
   text-decoration: none;
   white-space: nowrap;
@@ -94,7 +102,7 @@ a {
 }
 
 .feature-row {
-  flex: 1 1 0;
+  flex: 1 0 auto;
   min-height: clamp(135px, 20.8vh, 166px);
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -139,7 +147,8 @@ a {
   max-width: 470px;
   margin: 0;
   font-size: clamp(1rem, 1.8vw, 1.25rem);
-  line-height: 1.25;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
 }
 
 .text-link {
@@ -157,7 +166,7 @@ a {
 
 .clippy-image {
   width: min(190px, 68%);
-  max-height: 140px;
+  max-height: 148px;
   object-fit: contain;
 }
 
@@ -183,8 +192,8 @@ a {
 }
 
 .social-links a {
-  width: 40px;
-  height: 40px;
+  width: 44px;
+  height: 44px;
   display: block;
   overflow: hidden;
   border-radius: 50%;
@@ -204,7 +213,6 @@ a {
   background: var(--ink-purple);
   text-align: left;
   font-size: 1rem;
-  color: rgb(255, 255, 255);
 }
 
 .site-footer a {
@@ -250,7 +258,8 @@ a {
 .article-intro p {
   margin: 0;
   font-size: clamp(1.15rem, 2.2vw, 1.6rem);
-  line-height: 1.25;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
 }
 
 .conservation-copy h2 {
@@ -260,7 +269,8 @@ a {
 .conservation-copy p {
   margin: 0 0 18px;
   font-size: 1.05rem;
-  line-height: 1.25;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
 }
 
 .video-frame {
@@ -301,14 +311,16 @@ a {
     flex: 0 0 100%;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 8px 20px;
+    gap: 4px 8px;
   }
 
   .main-nav a {
     font-size: 1.1rem;
+    padding: 8px 10px;
   }
 
   .feature-row {
+    flex: 0 0 auto;
     min-height: 0;
     grid-template-columns: 1fr;
     padding: 12px 20px;
@@ -347,6 +359,18 @@ a {
 
   .article-intro p {
     font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 380px) {
+  .feature-row {
+    padding-right: 14px;
+    padding-left: 14px;
+  }
+
+  .article-main {
+    padding-right: 16px;
+    padding-left: 16px;
   }
 }
 
